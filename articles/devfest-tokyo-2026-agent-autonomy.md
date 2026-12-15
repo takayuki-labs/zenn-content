@@ -3,7 +3,7 @@ title: "AIエージェントに仕事を任せきるための設計 ― DevFest 
 emoji: "🛤️"
 type: "idea"
 topics: ["AIエージェント", "GoogleCloud", "devfest", "テックリード", "AIガバナンス"]
-published: false
+published: true
 ---
 
 ## はじめに
